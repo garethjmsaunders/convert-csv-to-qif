@@ -1,4 +1,4 @@
-# Starling CSV to QIF converter
+# Starling Bank CSV to QIF converter
 
 A small local browser-based tool for converting Starling Bank CSV statements into QIF files for import into Microsoft Money.
 
